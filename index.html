@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idera Studio · Elegí tu propuesta de landing</title>
+<meta name="description" content="Cinco propuestas de landing para Idera Studio. Elegí la que más te guste.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#121212;color:#f2f2f2;font-family:Inter,system-ui,sans-serif;line-height:1.5}
+header{text-align:center;padding:48px 20px 24px}
+header img{width:96px;height:96px;object-fit:contain;border-radius:50%}
+h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(2rem,6vw,3.2rem);margin-top:16px}
+.sub{color:#c9c9c9;font-size:1.15rem;margin-top:8px}
+main{max-width:1200px;margin:0 auto;padding:24px 20px 56px;display:grid;gap:24px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:#1c1c1c;border:1px solid #2e2e2e;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid #2e2e2e}
+.thumb iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;pointer-events:none;transform-origin:0 0;transform:scale(var(--s,.25))}
+.body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.num{color:#82CF4F;font-weight:500;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em}
+h2{font-family:"Space Grotesk",sans-serif;font-size:1.5rem}
+.body p{color:#c9c9c9;flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;margin-top:12px;background:#82CF4F;color:#121212;font-weight:700;text-decoration:none;border-radius:999px}
+.btn:hover{background:#97dc68}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+footer{text-align:center;color:#a8a8a8;padding:0 20px 40px;font-size:.9rem}
+footer a{color:#82CF4F;display:inline-flex;align-items:center;min-height:44px}
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/logo-idera.png" alt="Logo de Idera Studio" width="96" height="96">
+  <h1>Idera Studio</h1>
+  <p class="sub">Elegí la propuesta de landing que más te guste</p>
+</header>
+<main>
+    <article class="card">
+      <div class="thumb" style="background:#0b0b0b">
+        <iframe src="propuestas/propuesta-1-oscura.html" title="Miniatura de la propuesta 1: Oscura" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+      </div>
+      <div class="body">
+        <span class="num">Propuesta 1</span>
+        <h2>Oscura</h2>
+        <p>Fondo negro y acento verde: moderna, con mucho contraste.</p>
+        <a class="btn" href="propuestas/propuesta-1-oscura.html" aria-label="Ver propuesta 1: Oscura">Ver propuesta</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb" style="background:#f6f3ee">
+        <iframe src="propuestas/propuesta-2-clara.html" title="Miniatura de la propuesta 2: Clara editorial" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+      </div>
+      <div class="body">
+        <span class="num">Propuesta 2</span>
+        <h2>Clara editorial</h2>
+        <p>Fondo claro y tipografía de revista: aireada y elegante.</p>
+        <a class="btn" href="propuestas/propuesta-2-clara.html" aria-label="Ver propuesta 2: Clara editorial">Ver propuesta</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb" style="background:#82CF4F">
+        <iframe src="propuestas/propuesta-3-verde.html" title="Miniatura de la propuesta 3: Verde vibrante" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+      </div>
+      <div class="body">
+        <span class="num">Propuesta 3</span>
+        <h2>Verde vibrante</h2>
+        <p>Verde protagonista: energética y llamativa.</p>
+        <a class="btn" href="propuestas/propuesta-3-verde.html" aria-label="Ver propuesta 3: Verde vibrante">Ver propuesta</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb" style="background:#ffffff">
+        <iframe src="propuestas/propuesta-4-minimalista.html" title="Miniatura de la propuesta 4: Minimalista" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+      </div>
+      <div class="body">
+        <span class="num">Propuesta 4</span>
+        <h2>Minimalista</h2>
+        <p>Pocos elementos y mucho espacio: directa y limpia.</p>
+        <a class="btn" href="propuestas/propuesta-4-minimalista.html" aria-label="Ver propuesta 4: Minimalista">Ver propuesta</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb" style="background:#1c1c1c">
+        <iframe src="propuestas/propuesta-5-marca-personal.html" title="Miniatura de la propuesta 5: Marca personal" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+      </div>
+      <div class="body">
+        <span class="num">Propuesta 5</span>
+        <h2>Marca personal</h2>
+        <p>Centrada en quien está detrás del estudio: cercana y humana.</p>
+        <a class="btn" href="propuestas/propuesta-5-marca-personal.html" aria-label="Ver propuesta 5: Marca personal">Ver propuesta</a>
+      </div>
+    </article>
+</main>
+<footer><a href="https://www.instagram.com/idera_studio/">@idera_studio en Instagram</a></footer>
+<script>
+// Ajusta la escala de las miniaturas al ancho real de cada tarjeta.
+function ajustar(){document.querySelectorAll('.thumb').forEach(function(t){t.style.setProperty('--s',t.clientWidth/1280)})}
+addEventListener('resize',ajustar);ajustar();
+</script>
+</body>
+</html>
